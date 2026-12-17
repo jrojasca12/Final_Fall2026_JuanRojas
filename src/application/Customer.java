@@ -3,31 +3,33 @@ package application;
 import javafx.scene.control.*;
 
 public class Customer {
-	private TextField idField = new TextField();
-	private TextField nameField = new TextField();
-	private TextField phoneField = new TextField();
-	public Customer(TextField idField, TextField nameField, TextField phoneField) {
-		this.idField = idField;
-		this.nameField = nameField;
-		this.phoneField = phoneField;
+	private String customerId;
+	private String customerName;
+	private String phoneNumber;
+	
+	public Customer(String customerId, String customerName, String phoneNumber) {
+		this.customerId = customerId;
+		this.customerName = customerName;
+		this.phoneNumber = phoneNumber;
 	}
-	public TextField getIdField() {
-		return idField;
+	
+	public String getCustomerId() {
+		return customerId;
 	}
-	public TextField getNameField() {
-		return nameField;
+	public String getCustomerName() {
+		return customerName;
 	}
-	public TextField getPhoneField() {
-		return phoneField;
+	public String getPhoneNumber() {
+		return phoneNumber;
 	}
-	public void setIdField(TextField idField) {
-		this.idField = idField;
+	public void setCustomerId(String customerId) {
+		this.customerId = customerId;
 	}
-	public void setNameField(TextField nameField) {
-		this.nameField = nameField;
+	public void setCustomerName(String customerName) {
+		this.customerName = customerName;
 	}
-	public void setPhoneField(TextField phoneField) {
-		this.phoneField = phoneField;
+	public void setPhoneNumber(String phoneNumber) {
+		this.phoneNumber = phoneNumber;
 	}
 	
 	
